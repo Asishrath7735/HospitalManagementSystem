@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="home-body">
+
+    <div class="main-container">
+
+        <h1 class="title">🏥 Hospital Management System</h1>
+
+        <div class="dashboard-container">
+            <div class="card">
+                <h2>Total Patients</h2>
+                <p th:text="${totalPatients}">0</p>
+            </div>
+
+            <div class="card">
+                <h2>Total Doctors</h2>
+                <p th:text="${totalDoctors}">0</p>
+            </div>
+
+            <div class="card">
+                <h2>Total Appointments</h2>
+                <p th:text="${totalAppointments}">0</p>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href="/patients">Manage Patients</a>
+            <a href="/doctors">Manage Doctors</a>
+            <a href="/appointments">Manage Appointments</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

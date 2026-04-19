@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Appointments</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<h2>Appointments List</h2>
+<a href="/appointments/add">Book Appointment</a> | <a href="/">Home</a>
+<table>
+    <tr>
+        <th>ID</th><th>Patient Name</th><th>Doctor Name</th><th>Date</th><th>Action</th>
+    </tr>
+    <tr th:each="a : ${appointments}">
+        <td th:text="${a.id}"></td>
+        <td th:text="${a.patientName}"></td>
+        <td th:text="${a.doctorName}"></td>
+        <td th:text="${a.appointmentDate}"></td>
+        <td><a th:href="@{'/appointments/delete/' + ${a.id}}">Delete</a></td>
+    </tr>
+</table>
+</body>
+</html>
